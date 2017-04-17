@@ -19,9 +19,15 @@
 
 ### Features table:
 
-| Entity type  | Controller (TickHandler) | SweepSphereInAABBHandler | RayHitHandler | Can be added dinamically to the game state | Can be removed dinamically from the game state | AABB dynamic debug | SS dynamic debug
-| ------------- | - | - | -------- | - | - | - | - |
-| SWEPT_SPHERE  | Y |   | Y (TODO) |   |   |   | Y |
-| SOLID_DYNAMIC | Y |   | Y        |   |   |   |   |
-| SOLID_STATIC  | N |   |          |   |   |   |   |
-| NONE          | Y | Y |          | Y | Y | Y |   |
+| Entity type                                    | SWEPT_SPHERE | SOLID_DYNAMIC | SOLID_STATIC | NONE |
+| ---------------------------------------------- | ------------ | ------------- | ------------ | ---- |
+| Controller (TickHandler)                       | Y            | Y             | N            | Y    |
+| SweepSphereInAABBHandler                       |              |               |              | Y    |
+| RayHitHandler                                  | Y (TODO)     | Y             | N            |      |
+| Can be added dinamically to the game state     |              |               | N            | Y    |
+| Can be removed dinamically from the game state |              |               | N            | Y    |
+| AABB dynamic debug                             |              |               |              | Y    |
+| SS dynamic debug                               | Y            |               |              |      |
+| Can be dynamically moved                       | Y            | Y             | N            | Y    |
+| Can be dynamically rotated                     |              | Only in Y axe | N            | Y    |
+| Can be dynamically scaled                      |              |               |              | Y    |
