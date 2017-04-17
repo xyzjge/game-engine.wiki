@@ -1,5 +1,5 @@
 
-Taking into account how they collide with each other there are four types of entities:
+### Taking into account how they collide with each other there are four types of entities:
 
 1. SWEPT_SPHERE
 
@@ -16,3 +16,12 @@ Taking into account how they collide with each other there are four types of ent
 4. NONE
 
     This type of entities allow to implements items that doesn't collide with others entities (ie. pickups)
+
+### Features table:
+
+| Entity type  | Controller (TickHandler) | SweepSphereInAABBHandler | RayHitHandler | Can be added dinamically to the game state | Can be removed dinamically from the game state | AABB dynamic debug | SS dynamic debug
+| ------------- | - | - | -------- | - | - | - | - |
+| SWEPT_SPHERE  | Y |   | Y (TODO) |   |   |   | Y |
+| SOLID_DYNAMIC | Y |   | Y        |   |   |   |   |
+| SOLID_STATIC  | N |   |          |   |   |   |   |
+| NONE          | Y | Y |          | Y | Y | Y |   |
