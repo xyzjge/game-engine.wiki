@@ -2,11 +2,6 @@
 Taking into account how they collide with each other there are four types of entities:
 
 1. SWEPT_SPHERE
-2. SOLID_DYNAMIC
-3. SOLID_STATIC
-4. NONE
-
-1. SWEPT_SPHERE
 This type of entities are well suited for a character control (ie. an fps player or an enemy)
 
 2. SOLID_DYNAMIC
