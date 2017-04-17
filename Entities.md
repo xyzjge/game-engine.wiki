@@ -3,7 +3,7 @@ Taking into account how they collide with each other there are four types of ent
 
 1. SWEPT_SPHERE
 
-This type of entities are well suited for a character control (ie. an fps player or an enemy)
+    This type of entities are well suited for a character control (ie. an fps player or an enemy)
 
 2. SOLID_DYNAMIC
 
