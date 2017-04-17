@@ -20,7 +20,7 @@
 ### Features table:
 
 | Entity type                                    | SWEPT_SPHERE | SOLID_DYNAMIC | SOLID_STATIC | NONE |
-| ---------------------------------------------- | ------------ | ------------- | ------------ | ---- |
+| ---------------------------------------------- | :----------: | :-----------: | :----------: | :--: |
 | Controller (TickHandler)                       | Y            | Y             | N            | Y    |
 | SweepSphereInAABBHandler                       |              |               |              | Y    |
 | RayHitHandler                                  | Y (TODO)     | Y             | N            |      |
