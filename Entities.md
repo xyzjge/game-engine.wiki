@@ -32,4 +32,12 @@
 | Can be dynamically rotated                     |              | Only in Y axe | N            | Y    |
 | Can be dynamically scaled                      |              |               |              | Y    |
 
+Las entidades nacen mirando a z=1
+
+Avanzan hacia +z y retroceden hacia -z
+
+Strafe left hacia +x y strafe right hacia -x
+
+Al incrementar la rotacion en Y giran en sentido antihorario
+
 [[Home|Home]] 
