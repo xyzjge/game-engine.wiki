@@ -60,8 +60,11 @@ They can be solid or not solid.
 
 {|
 ! Entity type                                    !! SWEPT_SPHERE !! SOLID_DYNAMIC !! SOLID_STATIC !! NONE
+|-
 | ---------------------------------------------- || :----------: || :-----------: || :----------: || :--:
+|-
 | Controller (TickHandler)                       || Y            || Y             || N            || Y
+|-
 | SweepSphereInAABBHandler                       |              |               |              | Y    |
 | RayHitHandler                                  | Y (TODO)     | Y             | N            |      |
 | Can be added dinamically to the game state     |              |               | N            | Y    |
