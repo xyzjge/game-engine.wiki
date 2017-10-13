@@ -17,3 +17,11 @@ The collada parser and the skeleton animation system is based on the Collada Tut
 Basically the engine is a main loop that runs a game state.
 
 The game state has entities, particle systems, text, guis, …
+
+# Game States
+
+Game states are way to group related things together.
+
+There are some specialized types of game states (ie. menu game states, loading and background loading game states).
+
+The game states are notified of some events such as atachedToMainGameLoop or detachedFromMainGameLoop
