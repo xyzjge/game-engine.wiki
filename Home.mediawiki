@@ -59,7 +59,7 @@ They can be solid or not solid.
 == Features table: ==
 
 {|
-! Entity type                                    ! SWEPT_SPHERE ! SOLID_DYNAMIC ! SOLID_STATIC ! NONE 
+! Entity type                                    !! SWEPT_SPHERE !! SOLID_DYNAMIC !! SOLID_STATIC !! NONE 
 | ---------------------------------------------- | :----------: | :-----------: | :----------: | :--: |
 | Controller (TickHandler)                       | Y            | Y             | N            | Y    |
 | SweepSphereInAABBHandler                       |              |               |              | Y    |
