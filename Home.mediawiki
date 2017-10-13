@@ -26,5 +26,16 @@ There are some specialized types of game states (ie. menu game states, loading a
 
 The game states are notified of some events such as atachedToMainGameLoop or detachedFromMainGameLoop
 
-= Game States =
-kkkkkkkkkkk
+= Entities =
+
+Entities are one of the most rich objects in the engine.
+
+They allow the loading of 3d models and attach logic to this models.
+
+They can be animated or static.
+
+They can be moved and rotated.
+
+They can be solid or not solid.
+
+…
