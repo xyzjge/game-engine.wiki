@@ -65,21 +65,21 @@ They can be solid or not solid.
 |-
 | Controller (TickHandler)                       || Y            || Y             || N            || Y
 |-
-| SweepSphereInAABBHandler                       ||              ||               ||              || Y
+| SweepSphereInAABBHandler                       || &nbsp;       || &nbsp;        || &nbsp;       || Y
 |-
-| RayHitHandler                                  || Y (TODO)     || Y             || N            ||
+| RayHitHandler                                  || Y (TODO)     || Y             || N            || &nbsp;
 |-
-| Can be added dinamically to the game state     ||              ||               || N            || Y
+| Can be added dinamically to the game state     || &nbsp;       || &nbsp;        || N            || Y
 |-
-| Can be removed dinamically from the game state ||              ||               || N            || Y
+| Can be removed dinamically from the game state || &nbsp;       || &nbsp;        || N            || Y
 |-
-| AABB dynamic debug                             ||              ||               ||              || Y
+| AABB dynamic debug                             || &nbsp;       || &nbsp;        || &nbsp;       || Y
 |-
-| SS dynamic debug                               || Y            ||               ||              ||
+| SS dynamic debug                               || Y            || &nbsp;        || &nbsp;       || &nbsp;
 |-
 | Can be dynamically moved                       || Y            || Y             || N            || Y
 |-
-| Can be dynamically rotated                     ||              || Only in Y axe || N            || Y
+| Can be dynamically rotated                     || &nbsp;       || Only in Y axe || N            || Y
 |-
 | Can be dynamically scaled                      ||              ||               ||              || Y
 |}
