@@ -38,7 +38,7 @@ They can be moved and rotated.
 
 They can be solid or not solid.
 
-== Taking into account how they collide with each other there are four types of entities:
+== Taking into account how they collide with each other there are four types of entities: ==
 
 1. SWEPT_SPHERE
 
@@ -56,7 +56,7 @@ They can be solid or not solid.
 
     This type of entities allow to implements items that doesn't collide with others entities (ie. pickups)
 
-== Features table:
+== Features table: ==
 
 | Entity type                                    | SWEPT_SPHERE | SOLID_DYNAMIC | SOLID_STATIC | NONE |
 | ---------------------------------------------- | :----------: | :-----------: | :----------: | :--: |
