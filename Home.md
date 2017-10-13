@@ -1,1 +1,14 @@
-Welcome to the game-engine wiki!
+# History and Acknowledgement
+
+In the year 2009 I start to play with 3D programming using the JMonkey Engine.
+
+After some years I have a rough port of Blood’s first level but I have some issues with the first person control, enemy controls and moving objects (ie. enemies passing through moving objects).
+
+I don’t find a way to avoid they and almost give up the project.
+
+At that point (2016 I think) I found the ThinMatrix’s tutorials and this give me the opportunity of create an engine from scratch.
+
+The swept sphere collision detection system is based on Kasper Fauerby’s Improved Collision detection and Response paper (pointed out by who else but ThinMatrix in one of his videos).
+
+The collada parser and the skeleton animation system is based on the Collada Tutorial at http://www.wazim.com/ (now ThinMatrix has also a tutorial series on that subject).
+
