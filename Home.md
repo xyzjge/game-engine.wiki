@@ -1,8 +1,7 @@
 # Table of Contents  
 [[History and Acknowledgement|Home#History and Acknowledgement]] 
-[[Brief Introduction of the engine|Brief Introduction of the engine]] 
+[[Brief Introduction of the engine|Home#Brief Introduction of the engine]] 
 
-<a name="History and Acknowledgement"/>
 # History and Acknowledgement
 
 In the year 2009 I start to play with 3D programming using the JMonkey Engine.
