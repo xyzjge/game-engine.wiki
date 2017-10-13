@@ -58,5 +58,5 @@ A camera can be attached to the player or can be handled directly by a CameraCon
 
 == Ray casting ==
 
-Follow path
+== Follow path ==
 
