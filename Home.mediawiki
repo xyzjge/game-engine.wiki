@@ -69,19 +69,19 @@ They can be solid or not solid.
 |-
 | RayHitHandler                                  || Y (TODO)     || Y             || N            ||
 |-
-| Can be added dinamically to the game state     |              |               | N            | Y    |
+| Can be added dinamically to the game state     ||              ||               || N            || Y
 |-
-| Can be removed dinamically from the game state |              |               | N            | Y    |
+| Can be removed dinamically from the game state ||              ||               || N            || Y
 |-
-| AABB dynamic debug                             |              |               |              | Y    |
+| AABB dynamic debug                             ||              ||               ||              || Y
 |-
-| SS dynamic debug                               | Y            |               |              |      |
+| SS dynamic debug                               || Y            ||               ||              ||
 |-
-| Can be dynamically moved                       | Y            | Y             | N            | Y    |
+| Can be dynamically moved                       || Y            || Y             || N            || Y
 |-
-| Can be dynamically rotated                     |              | Only in Y axe | N            | Y    |
+| Can be dynamically rotated                     ||              || Only in Y axe || N            || Y
 |-
-| Can be dynamically scaled                      |              |               |              | Y    |
+| Can be dynamically scaled                      ||              ||               ||              || Y
 |}
 
 Las entidades nacen mirando a z=1
