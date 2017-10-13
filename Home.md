@@ -12,3 +12,8 @@ The swept sphere collision detection system is based on Kasper Fauerby’s Impro
 
 The collada parser and the skeleton animation system is based on the Collada Tutorial at http://www.wazim.com/ (now ThinMatrix has also a tutorial series on that subject).
 
+# Brief Introduction of the engine
+
+Basically the engine is a main loop that runs a game state.
+
+The game state has entities, particle systems, text, guis, …
