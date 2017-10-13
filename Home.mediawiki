@@ -65,9 +65,9 @@ They can be solid or not solid.
 |-
 | Controller (TickHandler)                       || Y            || Y             || N            || Y
 |-
-| SweepSphereInAABBHandler                       |              |               |              | Y    |
+| SweepSphereInAABBHandler                       ||              ||               ||              || Y
 |-
-| RayHitHandler                                  | Y (TODO)     | Y             | N            |      |
+| RayHitHandler                                  || Y (TODO)     || Y             || N            ||
 |-
 | Can be added dinamically to the game state     |              |               | N            | Y    |
 |-
