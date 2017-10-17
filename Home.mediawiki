@@ -30,6 +30,8 @@ The game states are notified of some events such as atachedToMainGameLoop or det
 
 = Entities =
 
+== Introduction ==
+
 Entities are one of the most rich objects in the engine.
 
 They allow the loading of 3d models and attach logic to this models.
