@@ -86,14 +86,27 @@ This type of entities allow to implements items that doesn't collide with others
 | Can be dynamically scaled                      ||              ||               ||              || Y
 |}
 
-Las entidades nacen mirando a z=1
+== Useful (I think) information ==
 
-Avanzan hacia +z y retroceden hacia -z
+Entities by default look at Z+
 
-Strafe left hacia +x y strafe right hacia -x
+Increasing z they move forward and decreasing it they move backwards
 
-Al incrementar la rotacion en Y giran en sentido antihorario
+Increasing x they strafe left and decreasing x they strafe right.
 
+Increasing y they move up and decreasing y they move down.
+
+Increasing the rotation in y they rotate anticlockwise (and decreasing it they rotate clockwise).
+
+The rotation in y is called YAW.
+
+Increasing the rotation in x they start to "look up" in Z- (and decreasing it they start to "look up" in Z+).
+
+The rotation in x is called PITCH.
+
+Increasing the rotation in z the left side start to "look up" in X+ (and decreasing it it start to "look up" in X-).
+
+The rotation in z is called ROLL.
 
 = Camera and CameraController =
 
