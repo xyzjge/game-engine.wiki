@@ -14,9 +14,11 @@ The collada parser and the skeleton animation system is based on the Collada Tut
 
 = Brief Introduction of the engine =
 
-Basically the engine is a main loop that runs a game state.
+The engine, among other things, provides game states, entities (they allow to load OBJ and DAE files and control the loaded models), a camera, particle systems, text, 2D and 3D animations, ...
 
-The game state has entities, particle systems, text, guis, …
+It also provides ray casting, a lookAt3d method, and more.
+
+In the future I plan to add at least, water and lights and shadows.
 
 = Game States =
 
@@ -34,7 +36,9 @@ They allow the loading of 3d models and attach logic to this models.
 
 They can be animated or static.
 
-They can be moved and rotated.
+The static models has to be in OBJ files and the animated models in COLLADA files.
+
+The entities can be moved, rotated and scaled.
 
 They can be solid or not solid.
 
