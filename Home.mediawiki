@@ -20,6 +20,12 @@ It also provides ray casting, a lookAt3d method, and more.
 
 In the future I plan to add at least, water and lights and shadows.
 
+There are a simple demo with source code (of the demo not the engine) at https://github.com/xyzjge/simple-demo
+
+The engine is provided as a obfucated jar (see the pom.xml file of the demo).
+
+Also there are some videos at https://www.youtube.com/channel/UCAoA0A4NlKedFQpHurqxk0w
+
 = Game States =
 
 Game states are way to group related things together.
