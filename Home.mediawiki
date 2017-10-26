@@ -28,7 +28,7 @@ Also there are some videos at https://www.youtube.com/channel/UCAoA0A4NlKedFQpHu
 
 = Game States =
 
-Game states are way to group related things together.
+Game states provide way to group related things together.
 
 There are some specialized types of game states (ie. menu game states, loading and background loading game states).
 
