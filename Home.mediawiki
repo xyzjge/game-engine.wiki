@@ -146,4 +146,4 @@ A camera can be attached to the player or can be handled directly by a CameraCon
 
 = Things to bear in mind =
 
-== Textures have to be square and it size has to be a power of two (width = height = power of two) ==
+== Textures have to be square and their size has to be a power of two (width = height = power of two) ==
