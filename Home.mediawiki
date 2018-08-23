@@ -16,11 +16,9 @@ The lights implementation is based on chapters 10 and 11 of the Antonio Hernánd
 
 = Brief Introduction of the engine =
 
-The engine, among other things, provides game states, entities (they allow to load OBJ and DAE files and control the loaded models), a camera, particle systems, text, 2D and 3D animations, ...
+The engine, among other things, provides game states, entities (they allow to load OBJ and DAE files and control the loaded models), a camera, a FPS player controller, particle systems, text, 2D and 3D animations, water, lights and shadows, terrains, ...
 
 It also provides ray casting, a lookAt3d method, and more.
-
-In the future I plan to add at least, water and lights and shadows.
 
 There are a simple demo with source code (of the demo not the engine) at https://github.com/xyzjge/simple-demo
 
