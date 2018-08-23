@@ -22,7 +22,7 @@ It also provides ray casting, a lookAt3d method, and more.
 
 There are a simple demo with source code (of the demo not the engine) at https://github.com/xyzjge/simple-demo
 
-The engine is provided as a obfucated jar (see the pom.xml file of the demo).
+The engine is provided as a obfuscated jar (see the pom.xml file of the demo).
 
 Also there are some videos at https://www.youtube.com/channel/UCAoA0A4NlKedFQpHurqxk0w
 
