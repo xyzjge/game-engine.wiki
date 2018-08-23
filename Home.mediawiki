@@ -52,7 +52,7 @@ They can be animated or static.
 
 The static models has to be in OBJ files and the animated models in COLLADA files.
 
-The entities can be moved, rotated and scaled (with some restrictions (ie. SWEPT_SPHERE entities can't be scaled up)).
+Entities can be moved, rotated and scaled (with some restrictions (ie. SWEPT_SPHERE entities can't be scaled up)).
 
 They can be solid or not solid.
 
