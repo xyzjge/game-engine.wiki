@@ -30,11 +30,17 @@ Also there are some videos at https://www.youtube.com/channel/UCAoA0A4NlKedFQpHu
 
 = Game States =
 
-Game states provide a way to group related things together.
+Game states, to some extent, can be seen as the building blocks of a game.
 
-There are some specialized types of game states (ie. menu game states, loading and background loading game states).
+They allow to construct and isolate for example a Menu, a Splash screen or a game level.
 
-The game states are notified of some events such as atachedToMainGameLoop or detachedFromMainGameLoop
+There are some specialized game states clases:
+
+BackgroundLoadingSplashScreenGameState and RunnableAbstractGameState work together to show a splash screen while loading in a background thread the resources of a game level.
+
+AbstractMenuItemBasedMenuGameState allows to construct a menu
+
+Game states also plays an important role in cleaning up resources.
 
 = Entities =
 
