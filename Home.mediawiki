@@ -34,7 +34,7 @@ They allow to construct and isolate for example a Menu, a Splash screen or a gam
 
 There are some specialized game states clases:
 
-* BackgroundLoadingSplashScreenGameState and RunnableAbstractGameState work together to show a splash screen while loading in a background thread the resources of a game level.
+* BackgroundLoadingSplashScreenGameState and RunnableAbstractGameState work together to show a splash screen while loading in a background thread the resources of a game level. [[Test|Background-loading]]
 
 * AbstractMenuItemBasedMenuGameState allows to construct a menu.
 
