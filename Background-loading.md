@@ -1,4 +1,4 @@
-This Clasess allow us to load a game level and, at the same time, give some feedback to the user.
+This Classes allow us to load a game level and, at the same time, give some feedback to the user.
 
 The game state that's represent the level of the game should inherit from RunnableAbstractGameState, and the splash screen should inherit from BackgroundLoadingSplashScreenGameState.
 
