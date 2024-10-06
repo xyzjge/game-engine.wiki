@@ -1,0 +1,1 @@
+This Clasess allow us to load a game level and, at the same time, give some feedback to the user.
